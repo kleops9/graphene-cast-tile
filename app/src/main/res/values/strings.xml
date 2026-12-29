@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cast screen</string>
+    <string name="choose_device">Cast screen to</string>
+    <string name="searching">Searching for TVs…</string>
+    <string name="nothing_found">No TV found yet. Check that the phone and the TV are on the same Wi-Fi.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_stop">Stop casting</string>
+
+    <string name="notification_channel_name">Casting</string>
+    <string name="notification_channel_description">Shown while the screen is on the TV.</string>
+
+    <string name="status_starting">Starting…</string>
+    <string name="status_streaming">Casting to %1$s</string>
+    <string name="status_streaming_generic">Casting</string>
+    <string name="status_failed">Casting failed</string>
+
+    <string name="error_start">Casting couldn\'t start. Please try again.</string>
+    <string name="error_network_lost">Casting stopped: the Wi-Fi connection was lost.</string>
+    <string name="error_session_ended">Casting stopped: the TV ended the connection.</string>
+    <string name="error_capture_stopped">Casting stopped.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scherm casten</string>
+    <string name="choose_device">Scherm casten naar</string>
+    <string name="searching">Tv\'s zoeken…</string>
+    <string name="nothing_found">Nog geen tv gevonden. Controleer of de telefoon en de tv op dezelfde wifi zitten.</string>
+    <string name="action_cancel">Annuleren</string>
+    <string name="action_stop">Casten stoppen</string>
+
+    <string name="notification_channel_name">Casten</string>
+    <string name="notification_channel_description">Zichtbaar zolang het scherm op de tv staat.</string>
+
+    <string name="status_starting">Starten…</string>
+    <string name="status_streaming">Cast naar %1$s</string>
+    <string name="status_streaming_generic">Aan het casten</string>
+    <string name="status_failed">Casten is mislukt</string>
+
+    <string name="error_start">Casten kon niet starten. Probeer het opnieuw.</string>
+    <string name="error_network_lost">Casten gestopt: de wifi-verbinding is weggevallen.</string>
+    <string name="error_session_ended">Casten gestopt: de tv heeft de verbinding verbroken.</string>
+    <string name="error_capture_stopped">Casten gestopt.</string>
+</resources>
